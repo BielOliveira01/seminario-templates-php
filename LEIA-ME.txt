@@ -1,0 +1,34 @@
+DEMONSTRAÇÃO AO VIVO — Sistemas de Templates no PHP
+====================================================
+
+INSTALAR (uma vez, em casa e no PC da sala)
+1. Abra o XAMPP e ligue Apache e MySQL.
+2. Copie a pasta "meu-crud" para C:\xampp\htdocs\
+3. Abra http://localhost/phpmyadmin > aba SQL > cole o conteúdo de banco.sql > Executar.
+4. Abra http://localhost/meu-crud  (deve aparecer a lista de produtos com o menu).
+   Se der erro de senha do banco: ajuste $senha em config/conexao.php.
+
+ANTES DE COMEÇAR A APRESENTAR
+- Abas abertas no navegador: listar.php, cadastrar.php e editar.php?id=1
+- Editor (VS Code) aberto com: config/conexao.php, templates/menu.php e listar.php
+- Fonte do editor em 22 ou mais (Ctrl + =)
+- Copie esta linha para colar na hora:
+    <a href="clientes.php">Clientes</a>
+
+ROTEIRO (cerca de 3 minutos — o Gabriel opera o computador o tempo todo)
+Slide 10 · Gabriel
+  - Mostra config/conexao.php: "dados do banco num lugar só".
+  - Mostra a linha require_once no topo de listar.php.
+Slide 11 · Akyza explica, Gabriel mostra
+  - Abre templates/menu.php: "só HTML, nenhuma lógica".
+  - Volta para listar.php e aponta a linha do include do menu.
+Slide 12 · Gabriel
+  - Em templates/menu.php, cola a linha do "Clientes" logo abaixo de "Novo produto". Salva (Ctrl + S).
+  - Aperta F5 em listar, cadastrar e editar: o link aparece nas três.
+  - Clica em "Clientes": a página abre com o menu, sem ninguém ter copiado nada.
+
+DEPOIS DA AULA
+- Apague a linha do "Clientes" do menu.php para poder repetir a demo.
+
+PLANO B
+- Se o XAMPP não funcionar no PC da sala, apresentem os slides 10 a 12, que mostram o mesmo código.

@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #0E1530; color: #EEF1FA; font-size: 18px; }
+
+.menu { display: flex; align-items: center; gap: 8px; padding: 16px 32px; background: #13224A; border-bottom: 2px solid #27315C; }
+.menu .marca { font-weight: bold; font-size: 22px; color: #22D3EE; margin-right: 24px; }
+.menu a { color: #AEB7D6; text-decoration: none; padding: 8px 14px; border-radius: 8px; }
+.menu a:hover { background: #1C3A5E; color: #EEF1FA; }
+
+.conteudo { max-width: 900px; margin: 32px auto; padding: 0 24px; }
+h1 { margin-top: 0; }
+
+table { width: 100%; border-collapse: collapse; background: #141C3A; border-radius: 12px; overflow: hidden; }
+th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #27315C; }
+th { background: #172A4F; }
+.acoes { display: flex; gap: 12px; align-items: center; }
+.acoes a { color: #22D3EE; }
+.acoes form { margin: 0; }
+
+.form { display: flex; flex-direction: column; gap: 16px; max-width: 420px; }
+.form label { display: flex; flex-direction: column; gap: 6px; }
+input { padding: 10px 12px; border-radius: 8px; border: 1px solid #27315C; background: #0D1430; color: #EEF1FA; font-size: 16px; }
+button { padding: 10px 16px; border: 0; border-radius: 8px; background: #22D3EE; color: #0A0F1F; font-weight: bold; cursor: pointer; font-size: 16px; }
+button.perigo { background: transparent; color: #F87171; padding: 0; font-weight: normal; }
+
+.aviso { background: #0F3328; border: 1px solid #34D399; padding: 10px 14px; border-radius: 8px; }
+.rodape { text-align: center; color: #8390B8; padding: 32px; font-size: 14px; }
